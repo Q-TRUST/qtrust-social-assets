@@ -1,0 +1,8 @@
+How many times does your team type the same customer data?
+
+In Odoo, the journey is one continuous line:
+Lead > Opportunity > Quotation > Sales Order > Delivery > Invoice > Payment
+
+Management sees the pipeline. Sales sees the status. Accounting sees the invoice. And nobody has to ask "did we deliver?" on WhatsApp.
+
+Want to see your sales cycle in this flow? Request a demo: q-trust.tech

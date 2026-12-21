@@ -1,0 +1,15 @@
+"Where did this purchase order come from?" We hear this question in almost every first meeting.
+
+The usual pattern: someone asks verbally, someone else creates a PO, the warehouse receives the goods, and finance finds out when the bill arrives.
+
+The fix we usually set up with standard Odoo apps:
+• A purchase request from the department
+• Approval, then an RFQ and a Purchase Order
+• Receipt in the correct warehouse
+• A Vendor Bill linked to that receipt
+
+Every PO then has a requester, an approver, and a receipt behind it.
+
+(Client details withheld.)
+
+Does this sound familiar? Book a 45-minute demo and we will map your purchase flow live: q-trust.tech

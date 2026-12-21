@@ -1,0 +1,12 @@
+The best configuration fails if the team does not use it. Here is how we prevent that.
+
+How a Q-Trust project runs:
+1. Analysis: we map your real process, not a generic one
+2. Configuration: standard first, custom only when justified
+3. Data migration, checked before import
+4. Training by role, on your own data
+5. Go-live and support while habits form
+
+Users who understand the "why" stop working around the system.
+
+Planning an Odoo rollout, or rescuing one that stalled? Message us: info@q-trust.tech

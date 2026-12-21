@@ -1,0 +1,14 @@
+Going live with e-invoicing? Every country has its own tax rules, but the checklist is always similar.
+
+Before your first e-invoice, check five things:
+1. Tax registration data on your company and on every customer
+2. Product codes required by your tax authority
+3. The correct tax types and rates
+4. Your digital signature and tax portal credentials, ready to use
+5. A full test in the authority's test environment before real invoices
+
+Most delays we see come from missing master data, not from the system.
+
+We configure Odoo's localized tax and e-invoicing support to the rules of your country, so your invoices are ready from day one.
+
+Want us to review your readiness? Message us: info@q-trust.tech

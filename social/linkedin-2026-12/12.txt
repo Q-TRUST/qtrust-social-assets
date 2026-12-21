@@ -1,0 +1,12 @@
+A contractor can win every tender and still lose money on site. Usually, you find out too late.
+
+The leak is cost you cannot see in time: materials, subcontractors, and site expenses that are not tied to the project.
+
+Our Construction solution for Odoo shows it while the project is running:
+• A budget for each project
+• Purchases, subcontractor bills, and site expenses linked to the project
+• Actual cost versus planned cost
+• Control of site materials and warehouse receipts
+• Multi-language, multi-branch, and multi-company
+
+Work in construction? Ask for the Construction demo and bring one live project: q-trust.tech

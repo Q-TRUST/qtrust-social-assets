@@ -1,0 +1,10 @@
+Who approved this purchase? If nobody can answer in 10 seconds, you have a control gap.
+
+Three standard Odoo settings give you control before the money moves:
+1. Purchase Order approval, so only the right person confirms it
+2. Vendor Bill matching, so a bill is checked against the PO and the receipt before it is paid
+3. A required warehouse on every purchase request, so goods arrive where they should
+
+No heavy customization is needed. You agree on a clear approval path, and Odoo enforces it.
+
+Want to see this on your own purchasing cycle? Request a demo: q-trust.tech

@@ -1,0 +1,11 @@
+A car that is out with a customer but still shows as "available" costs you twice.
+
+Our Car Rental solution for Odoo gives the counter, the fleet manager, and the accountant one source of truth:
+• Rentals with or without a driver
+• Pricing by hour, day, week, month, trip, distance, or special contract
+• Approvals and insurance
+• Fleet integration and availability per vehicle
+• Utilization and revenue reports
+• Multi-language, multi-branch, and multi-company
+
+Run a rental business? Ask for the Car Rental demo: q-trust.tech

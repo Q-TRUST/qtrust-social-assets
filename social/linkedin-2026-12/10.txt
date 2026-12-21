@@ -1,0 +1,14 @@
+A cheque that bounces after handover is the most expensive cheque in real estate.
+
+Developers sell on installments, and installments run on cheques. If cheques live outside the accounting system, collection is blind.
+
+In our Real Estate solution:
+• Every installment can carry its cheque
+• The cheque lifecycle creates the journal entries
+• Follow-up lists show cheques due and pending cheques by customer
+• Customer statements and installment reports are ready to use
+• An optional migration tool imports your old data from Excel, with a preview and validation before you confirm
+
+Collections stop being guesswork.
+
+Want to see installments and cheques in action? Ask for the Real Estate demo: q-trust.tech

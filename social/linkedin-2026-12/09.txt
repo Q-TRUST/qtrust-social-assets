@@ -1,0 +1,11 @@
+Adding a branch should not mean adding a new system.
+
+In every new project, we set up Multi-Company and Multi-Branch from day one:
+• Data isolation between companies and branches
+• Users see only what their role needs
+• Consolidated reports for management
+• Warehouses, journals, and approvals per branch
+
+Retrofitting this later is expensive. On day one, it takes a few hours of planning.
+
+Planning to grow? Let us design your structure in a demo: q-trust.tech

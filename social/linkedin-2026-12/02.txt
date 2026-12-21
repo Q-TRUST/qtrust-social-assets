@@ -1,0 +1,15 @@
+A real estate sale does not end when the contract is signed. That is when the hard part starts.
+
+Installments. Cheques. Follow-ups. Customer statements. In many developers' offices, these live in four different files.
+
+Our Real Estate solution for Odoo keeps the whole chain in one place:
+• Project > Building > Unit, with area, price, images, and video
+• Reservation and sales contract as a printable PDF
+• Installment schedule for every contract
+• Cheques received, with their journal entries
+• Follow-up reports for installments and cheques
+• CRM to track every lead until the unit is sold
+
+It is multi-language, multi-branch, and multi-company by design.
+
+Want to see it from project to cheque? Request the Real Estate demo: q-trust.tech
